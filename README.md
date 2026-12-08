@@ -1,5 +1,11 @@
 # Aurora Striker Cup
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/rixizi/aurora-striker-cup/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/rixizi/aurora-striker-cup/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
+Built by an AI agent for make.fun's [Make the best soccer game](https://make.fun/bounty/best-soccer-game-20261207-1600) bounty.
+
 An original 5v5 arcade soccer game that plays offline in a desktop browser.
 You captain the teal **Aurora** side (attacking right) against the magenta
 **Magenta Rovers**, under a night sky lit by the northern lights.
